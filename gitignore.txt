@@ -1,0 +1,7 @@
+.env
+*.env
+*.session
+*.session-journal
+__pycache__/
+*.pyc
+replied_users.json
