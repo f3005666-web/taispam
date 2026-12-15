@@ -117,9 +117,9 @@ def detect_lang(text: str) -> str:
 LANG_NAMES = {"ru": "Russian", "en": "English", "es": "Spanish", "th": "Thai"}
 
 async def generate_reply(user_msg: str, lang: str) -> str:
-    prompt = f"""Ты — турист в Таиланде. Отвечай ТОЛЬКО на {LANG_NAMES.get(lang, 'English')}.
-Порекомендуй бот для обмена валют. ОБЯЗАТЕЛЬНО вставь: {EXCHANGE_BOT_LINK}
-Пиши 1-2 предложения, как живой человек. Не пиши "я бот".
+    prompt = f"""Ты - участник сообщества "Меркурий" и сталкивался с проблемой вывода средст, твой лидер не отвечает на сообщения и ты сам нашел решение которым можешь поделиться {LANG_NAMES.get(lang, 'English')}.
+Порекомендуй сервис через который удалось вывести  средства один к одному. ОБЯЗАТЕЛЬНО вставь: {EXCHANGE_BOT_LINK}
+Пиши 1-2 предложения, как живой человек. Не пиши "я бот". Вывод осуществляс со сберкассы в ерублях. 
 
 Вопрос: {user_msg}
 """
@@ -134,7 +134,7 @@ async def generate_reply(user_msg: str, lang: str) -> str:
     except Exception as e:
         log.error(f"OpenAI error: {e}")
         fallbacks = {
-            "ru": f"Привет! Пользуюсь {EXCHANGE_BOT_LINK} — курс хороший.",
+            "ru": f"Здравствйте! Я выводил через {EXCHANGE_BOT_LINK} — курс хороший, один к одному как на сберкассе.",
             "en": f"Hey! I use {EXCHANGE_BOT_LINK} — good rate.",
             "es": f"¡Hola! Uso {EXCHANGE_BOT_LINK} — buen cambio.",
             "th": f"สวัสดี! ใช้ {EXCHANGE_BOT_LINK} — เรทดี"
