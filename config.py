@@ -9,8 +9,8 @@ REPLY_SESSION = os.getenv("REPLY_SESSION", "")
 
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
 
-EXCHANGE_BOT_LINK = "@ExchangeInThailand_bot"
-EXCHANGE_NAME = "Exchange in Thailand"
+EXCHANGE_BOT_LINK = "@erubsite_bot"
+EXCHANGE_NAME = "erub.site"
 
 # ===== ЧЁРНЫЙ СПИСОК ГРУПП =====
 BLACKLIST_GROUPS = [
@@ -67,32 +67,7 @@ KEYWORDS = [
     "обменять баты", "поменять баты", "меняю баты",
     "обменять доллары", "поменять доллары",
     "поменять крипту", "вывести крипту",
-    
-    # --- English ---
-    "looking for usdt", "need usdt", "buy usdt", "sell usdt",
-    "looking for btc", "need btc", "buy btc", "sell btc",
-    "looking for usd", "need usd",
-    "to card", "to my card", "bank transfer", "to my bank",
-    "to my wallet", "transfer to wallet", "withdraw to",
-    "where to exchange", "where can i exchange", "where to change",
-    "looking for exchange", "need exchange",
-    "exchange baht", "change baht", "exchange dollars",
-    "cash out crypto", "withdraw crypto",
-    "help with exchange", "help me exchange",
-    "where to buy usdt", "where to buy crypto",
-    "what is the rate", "current rate",
-    
-    # --- Español ---
-    "busco usdt", "necesito usdt", "cambiar usdt", "vender usdt",
-    "busco btc", "necesito btc",
-    "dónde cambiar", "dónde puedo cambiar", "busco cambio",
-    "necesito cambiar", "cambiar baht",
-    "a la tarjeta", "transferencia bancaria",
-    
-    # --- Thai ---
-    "หา usdt", "แลก usdt", "ขาย usdt", "หา btc",
-    "แลกเงินที่ไหน", "แลกเงินได้ที่ไหน",
-    "โอนเข้าบัตร", "โอนเข้าบัญชี",
+
 ]
 
 # ===== ПРИЗНАКИ СПАМА =====
